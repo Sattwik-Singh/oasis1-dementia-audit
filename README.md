@@ -38,7 +38,7 @@ Evaluation, data-leakage, slice-position, and confound-probe audit of a 2D ResNe
 ├── figures/
 │   ├── task2_slice_position.png  # Per-slice-index performance curve (Seed 0)
 │   └── task2_gradcam.png         # Grad-CAM overlays on slice 128 across classes
-├── report.pdf                    # 3-page technical audit report
+├── report.pdf                    # 5-page technical audit report
 ├── requirements.txt              # Python dependencies
 └── README.md
 ```
